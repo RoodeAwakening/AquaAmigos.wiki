@@ -1,14 +1,14 @@
 db schema
 
 # User
-## id
-## first name 
-## last name
-## username
-## email
-## password
-## profile photo
-## role
+- id
+- first name 
+- last name
+- username
+- email
+- password
+- profile photo
+- role
 
 # Event
 ## id
