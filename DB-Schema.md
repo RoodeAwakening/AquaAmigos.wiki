@@ -11,20 +11,25 @@ db schema
 - role
 
 # Event
-## id
-## title
-## date
-## main address
-## parking address
-## time
-## event details
-## additional information
+- id
+- title
+- date
+- main address
+- parking address
+- time
+- event details
+- additional information
 
 # PhotosLibrary
-## Event title
-## Event description
-## Event date
-## photos
+- Event title
+- Event description
+- Event date
+- photos
 
 # Articles / News
+- tags
+- title
+- description
+- photo
+- contents
 
