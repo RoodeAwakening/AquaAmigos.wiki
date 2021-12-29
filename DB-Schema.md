@@ -8,6 +8,7 @@ db schema
 - email
 - password
 - profile photo
+- dob
 - role
 
 # Event
@@ -19,6 +20,7 @@ db schema
 - time
 - event details
 - additional information
+- rsvp'd users
 
 # PhotosLibrary
 - Event title
