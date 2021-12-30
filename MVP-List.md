@@ -28,3 +28,8 @@
 --- Logged in user can post a link to an interesting article. Admin and poster have power to delete articles. 
 --- Search feature of the blogs. 
 --- Non Logged in user when the click publish on a blog will be redirected to the account sign up and how to become a member. 
+
+
+Contact Page set to contact based on need like event and goes to specific email 
+
+Vote page shows optional votes which goes to a private results page , trustee can see people and all members can see numbers
