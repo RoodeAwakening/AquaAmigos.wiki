@@ -8,3 +8,4 @@ Welcome to the aquaAmigos wiki!
 - [Frontend Routes](https://github.com/RoodeAwakening/aquaAmigos/wiki/Frontend-Routes)
 - [DB Schema](https://github.com/RoodeAwakening/aquaAmigos/wiki/DB-Schema)
 - [Wireframe](https://github.com/RoodeAwakening/aquaAmigos/wiki/Wireframe)
+- [Library's] (https://github.com/RoodeAwakening/aquaAmigos/wiki/Library's)
